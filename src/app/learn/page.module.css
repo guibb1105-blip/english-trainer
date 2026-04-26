@@ -1,0 +1,247 @@
+.container {
+  padding: 16px;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 200px;
+  color: #6b7280;
+}
+
+.progress {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.progressBar {
+  flex: 1;
+  height: 6px;
+  background: #e5e7eb;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.progressFill {
+  height: 100%;
+  background: #0070f3;
+  transition: width 0.3s;
+}
+
+.progressText {
+  font-size: 14px;
+  color: #6b7280;
+  font-weight: 500;
+}
+
+.questionCard {
+  background: white;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.questionType {
+  display: inline-block;
+  padding: 4px 12px;
+  background: #e0e7ff;
+  color: #4338ca;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 500;
+  margin-bottom: 16px;
+}
+
+.questionText {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.option {
+  padding: 14px 16px;
+  background: #f3f4f6;
+  border: 2px solid transparent;
+  border-radius: 12px;
+  font-size: 15px;
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.option:hover:not(:disabled) {
+  background: #e5e7eb;
+}
+
+.option:disabled {
+  cursor: default;
+}
+
+.option.correct {
+  background: #d1fae5;
+  border-color: #10b981;
+  color: #065f46;
+}
+
+.option.wrong {
+  background: #fee2e2;
+  border-color: #ef4444;
+  color: #991b1b;
+}
+
+.spellingArea {
+  display: flex;
+  gap: 10px;
+}
+
+.spellingInput {
+  flex: 1;
+  padding: 14px 16px;
+  border: 2px solid #e5e7eb;
+  border-radius: 12px;
+  font-size: 16px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.spellingInput:focus {
+  border-color: #0070f3;
+}
+
+.submitBtn {
+  padding: 14px 24px;
+  background: #0070f3;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.submitBtn:disabled {
+  background: #d1d5db;
+  cursor: not-allowed;
+}
+
+.resultArea {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid #e5e7eb;
+}
+
+.resultBadge {
+  display: inline-block;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.correctBadge {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.wrongBadge {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.correctAnswer {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 16px;
+}
+
+.nextBtn {
+  width: 100%;
+  padding: 14px;
+  background: #0070f3;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.finishedCard {
+  text-align: center;
+  padding: 40px 24px;
+}
+
+.celebration {
+  font-size: 64px;
+  margin-bottom: 16px;
+}
+
+.finishedCard h1 {
+  font-size: 24px;
+  margin-bottom: 24px;
+}
+
+.resultStats {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-bottom: 32px;
+}
+
+.resultItem {
+  text-align: center;
+}
+
+.resultValue {
+  display: block;
+  font-size: 28px;
+  font-weight: 700;
+  color: #0070f3;
+}
+
+.resultLabel {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.finishedActions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.primaryBtn {
+  padding: 14px;
+  background: #0070f3;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.secondaryBtn {
+  display: block;
+  padding: 14px;
+  background: white;
+  color: #0070f3;
+  border: 2px solid #0070f3;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 500;
+  text-align: center;
+}
